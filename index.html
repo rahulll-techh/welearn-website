@@ -465,7 +465,45 @@
   }
 
 }</style>
-</head>
+<style id="why-welearn-mobile-fix">
+@media screen and (max-width: 760px) {
+
+  #why-welearn .why-welearn-grid.why-feature-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row !important;
+    gap: 14px !important;
+    width: 100% !important;
+  }
+
+  #why-welearn .why-welearn-grid.why-feature-grid article,
+  #why-welearn .why-welearn-grid.why-feature-grid article:nth-child(n) {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: auto !important;
+    justify-self: stretch !important;
+    box-sizing: border-box !important;
+    padding: 22px !important;
+  }
+
+  #why-welearn .why-welearn-grid.why-feature-grid article > div {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  #why-welearn .why-welearn-grid.why-feature-grid h3 {
+    font-size: 18px !important;
+    line-height: 1.4 !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  #why-welearn .why-welearn-grid.why-feature-grid p {
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+  }
+}
+</style></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav-wrap"><nav class="nav" aria-label="Main navigation">
