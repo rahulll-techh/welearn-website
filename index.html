@@ -435,7 +435,36 @@
 
 .footer-bottom>a.footer-email{font-size:inherit;letter-spacing:0;text-transform:none}.brand-full-logo{display:block;width:220px;max-width:100%;height:auto;max-height:64px;object-fit:contain}@media(max-width:760px){.brand-full-logo{width:180px;max-height:56px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-.partner-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important}.partner-success{width:min(480px,calc(100vw - 28px));border:1px solid #BFC1C5;border-radius:24px;corner-shape:superellipse(1.5);padding:36px;background:#E8E5E0;color:#190645;box-shadow:0 24px 90px rgba(25,6,69,.28)}.partner-success::backdrop{background:rgba(25,6,69,.78);backdrop-filter:blur(4px)}.partner-success h2{font:500 clamp(40px,8vw,60px)/.95 var(--display);letter-spacing:-.07em;margin:24px 0 12px}.partner-success p{font-size:14px;line-height:1.7;color:#514A60}.partner-success .button{margin-top:10px}.magnetic-button{--magnetic-x:0px;--magnetic-y:0px;transition:transform .2s cubic-bezier(.2,.75,.25,1)}.magnetic-button:hover{transform:translate(var(--magnetic-x),calc(var(--magnetic-y) - 3px))}@media(prefers-reduced-motion:reduce){.magnetic-button,.magnetic-button:hover{transform:none!important;transition:none!important}}</style>
+.partner-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important}.partner-success{width:min(480px,calc(100vw - 28px));border:1px solid #BFC1C5;border-radius:24px;corner-shape:superellipse(1.5);padding:36px;background:#E8E5E0;color:#190645;box-shadow:0 24px 90px rgba(25,6,69,.28)}.partner-success::backdrop{background:rgba(25,6,69,.78);backdrop-filter:blur(4px)}.partner-success h2{font:500 clamp(40px,8vw,60px)/.95 var(--display);letter-spacing:-.07em;margin:24px 0 12px}.partner-success p{font-size:14px;line-height:1.7;color:#514A60}.partner-success .button{margin-top:10px}.magnetic-button{--magnetic-x:0px;--magnetic-y:0px;transition:transform .2s cubic-bezier(.2,.75,.25,1)}.magnetic-button:hover{transform:translate(var(--magnetic-x),calc(var(--magnetic-y) - 3px))}@media(prefers-reduced-motion:reduce){.magnetic-button,.magnetic-button:hover{transform:none!important;transition:none!important}}/* WHY WELEARN - MOBILE RESPONSIVENESS */
+
+@media (max-width: 760px) {
+
+  #why-welearn .why-feature-grid {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+    width: 100% !important;
+  }
+
+  #why-welearn .why-feature-grid article {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: auto !important;
+    padding: 22px 20px !important;
+  }
+
+  #why-welearn .why-feature-grid h3 {
+    font-size: 18px !important;
+    line-height: 1.4 !important;
+    overflow-wrap: break-word;
+  }
+
+  #why-welearn .why-feature-grid p {
+    font-size: 13px !important;
+    line-height: 1.75 !important;
+  }
+
+}</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
