@@ -503,7 +503,82 @@
     line-height: 1.7 !important;
   }
 }
-</style></head>
+/* =========================================
+   MOBILE HEADER REFINEMENT — WELEARN INDIA
+   ========================================= */
+
+@media screen and (max-width: 640px) {
+
+  .nav {
+    height: 76px !important;
+    padding: 0 18px !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  /* Logo */
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .brand-logo {
+    width: 43px !important;
+    height: 43px !important;
+    flex-shrink: 0;
+  }
+
+  .brand-name {
+    font-size: 13px !important;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  .brand-name small {
+    font-size: 7px !important;
+    letter-spacing: 1.2px !important;
+    margin-top: 3px;
+  }
+
+  /* Partner button */
+  .nav-cta {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    white-space: nowrap !important;
+    flex-shrink: 0;
+    margin: 0 !important;
+    padding: 12px 13px !important;
+    font-size: 10px !important;
+    line-height: 1 !important;
+    border-radius: 18px;
+  }
+
+  .nav-cta span {
+    margin-left: 0 !important;
+    font-size: 14px;
+  }
+
+  /* Hamburger menu */
+  .menu-toggle {
+    flex-shrink: 0;
+    margin: 0 !important;
+    padding: 8px !important;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .menu-toggle span {
+    width: 20px;
+  }
+
+}</style></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav-wrap"><nav class="nav" aria-label="Main navigation">
