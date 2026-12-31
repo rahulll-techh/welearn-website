@@ -572,6 +572,49 @@
     font-size: 13px;
   }
 
+}/* PREMIUM THREE-LINE HAMBURGER */
+
+@media screen and (max-width: 640px) {
+
+  .menu-toggle {
+    width: 38px !important;
+    height: 38px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center;
+    justify-content: center;
+    gap: 5px !important;
+    padding: 6px !important;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 23px !important;
+    height: 2px !important;
+    background: #190645 !important;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+  }
+
+  .menu-toggle span:nth-child(2) {
+    width: 16px !important;
+  }
+
+  .menu-toggle::after {
+    content: "";
+    display: block;
+    width: 23px;
+    height: 2px;
+    background: #190645;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+  }
+
+  .menu-toggle:hover span,
+  .menu-toggle:hover::after {
+    width: 23px !important;
+  }
 }</style></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
