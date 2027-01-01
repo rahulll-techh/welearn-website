@@ -822,6 +822,26 @@
     }
 }
 
+
+/* Impact timeline alignment: six milestones, with the connector ending at the
+   centre of the first and last point. */
+.impact .timeline-scroll{width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;padding:12px 0 16px;scrollbar-color:#BFC1C5 transparent;scroll-snap-type:x proximity}
+.impact .timeline{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,2vw,28px);width:100%;min-width:0;margin:38px 0 0;padding:0}
+.impact .timeline-line{position:absolute;z-index:0;left:8.333333%;right:8.333333%;top:5px;bottom:auto;width:auto;height:1px;background:rgba(191,193,197,.6)}
+.impact .timeline-item{position:relative;z-index:1;min-width:0;padding:0}
+.impact .timeline-point{display:flex;flex-direction:column;align-items:center;gap:15px;width:100%;min-height:94px;padding:0 7px 8px;border:0;background:transparent;color:var(--ivory);text-align:center;cursor:pointer;scroll-snap-align:center}
+.impact .timeline-point .time-dot{position:relative;left:auto;top:auto;flex:none;width:11px;height:11px;margin:0;border:2px solid #190645;background:#BFC1C5;outline:1px solid #BFC1C5;border-radius:50%}
+.impact .timeline-title{display:block;max-width:100%;font:600 12px/1.45 var(--sans);color:#E8E5E0;overflow-wrap:anywhere}
+.impact .timeline-detail{width:100%;max-width:1080px;margin:16px auto 0}
+@media(max-width:760px){
+ .impact .timeline{width:760px;min-width:760px;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:30px}
+ .impact .timeline-line{left:8.333333%;right:8.333333%}
+ .impact .timeline-point{min-height:102px;padding-left:5px;padding-right:5px;gap:14px}
+ .impact .timeline-title{font-size:11px;line-height:1.45}
+ .impact .timeline-detail{padding:15px 16px}
+ .impact .timeline-hint{margin-top:34px}
+}
+@media(prefers-reduced-motion:reduce){.impact .timeline-scroll{scroll-behavior:auto}}
 </style></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
