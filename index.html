@@ -1127,6 +1127,32 @@
     font-size:9px !important;
   }
 }
+
+/* Subtle lift and soft shadow for collaboration cards. */
+#why-welearn .why-collaborators .partner-logo-card{
+  position:relative;
+  transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+  will-change:transform;
+}
+#why-welearn .why-collaborators .partner-logo-card:hover{
+  transform:translateY(-4px) !important;
+  box-shadow:0 9px 20px rgba(25,6,69,.14);
+  border-color:#190645;
+}
+#why-welearn .why-collaborators .partner-logo-card:focus-within{
+  outline:2px solid #190645;
+  outline-offset:3px;
+}
+@media(hover:none), (prefers-reduced-motion:reduce){
+  #why-welearn .why-collaborators .partner-logo-card{
+    transition:none;
+    will-change:auto;
+  }
+  #why-welearn .why-collaborators .partner-logo-card:hover{
+    transform:none !important;
+    box-shadow:none;
+  }
+}
 </style></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
