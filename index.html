@@ -1050,6 +1050,83 @@
     max-height:53px !important;
   }
 }
+
+/* Final collaborator-card sizing: uniform dimensions, compact footprint,
+   and clearer type at every breakpoint. */
+#why-welearn .why-collaborators .partner-logo-grid{
+  align-items:stretch !important;
+}
+#why-welearn .why-collaborators .partner-logo-card{
+  box-sizing:border-box !important;
+  width:76.5% !important;
+  min-width:0 !important;
+  max-width:none !important;
+  height:112px !important;
+  min-height:112px !important;
+  padding:7px 8px !important;
+  margin:0 auto !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:4px !important;
+  transform:none !important;
+}
+#why-welearn .why-collaborators .partner-logo-mark{
+  width:100% !important;
+  height:52px !important;
+  min-height:52px !important;
+  flex:0 0 52px !important;
+  margin:0 !important;
+}
+#why-welearn .why-collaborators .partner-logo-mark img{
+  max-width:100% !important;
+  max-height:48px !important;
+  object-fit:contain !important;
+}
+#why-welearn .why-collaborators .partner-logo-card>span{
+  display:block !important;
+  max-width:100% !important;
+  font-size:10px !important;
+  line-height:1.25 !important;
+  text-align:center !important;
+  overflow-wrap:anywhere !important;
+}
+#why-welearn .why-collaborators .partner-logo-card>small{
+  display:block !important;
+  font-size:9px !important;
+  line-height:1.2 !important;
+  text-align:center !important;
+}
+@media(max-width:900px){
+  #why-welearn .why-collaborators .partner-logo-card{
+    width:82% !important;
+    height:112px !important;
+    min-height:112px !important;
+  }
+}
+@media(max-width:560px){
+  #why-welearn .why-collaborators .partner-logo-card{
+    width:88% !important;
+    height:108px !important;
+    min-height:108px !important;
+    padding:6px !important;
+  }
+  #why-welearn .why-collaborators .partner-logo-mark{
+    height:48px !important;
+    min-height:48px !important;
+    flex-basis:48px !important;
+  }
+  #why-welearn .why-collaborators .partner-logo-mark img{
+    max-height:44px !important;
+  }
+  #why-welearn .why-collaborators .partner-logo-card>span{
+    font-size:10px !important;
+  }
+  #why-welearn .why-collaborators .partner-logo-card>small{
+    font-size:9px !important;
+  }
+}
 </style></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
