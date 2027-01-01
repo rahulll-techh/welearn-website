@@ -842,6 +842,52 @@
  .impact .timeline-hint{margin-top:34px}
 }
 @media(prefers-reduced-motion:reduce){.impact .timeline-scroll{scroll-behavior:auto}}
+
+/* Balanced collaborator cards after the list update */
+#why-welearn .partner-logo-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+  align-items:stretch;
+}
+#why-welearn .partner-logo-card{
+  width:100%;
+  min-width:0;
+  min-height:190px;
+  height:100%;
+  margin:0;
+  transform:none;
+  padding:16px 14px;
+  align-items:center;
+  justify-content:center;
+}
+#why-welearn .partner-logo-mark{
+  height:104px;
+  flex:0 0 104px;
+  display:grid;
+  place-items:center;
+  width:100%;
+}
+#why-welearn .partner-logo-mark img{
+  max-width:min(100%,190px);
+  max-height:92px;
+  object-fit:contain;
+}
+#why-welearn .partner-logo-card>span{
+  max-width:100%;
+  text-align:center;
+  overflow-wrap:anywhere;
+}
+@media(max-width:760px){
+  #why-welearn .partner-logo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+  #why-welearn .partner-logo-card{min-height:174px;padding:13px 10px}
+  #why-welearn .partner-logo-mark{height:88px;flex-basis:88px}
+  #why-welearn .partner-logo-mark img{max-height:80px}
+}
+@media(max-width:360px){
+  #why-welearn .partner-logo-grid{grid-template-columns:1fr}
+  #why-welearn .partner-logo-card{min-height:160px}
+}
 </style></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
