@@ -1153,6 +1153,12 @@
     box-shadow:none;
   }
 }
+
+/* Preetham H portrait: tighter, centered crop while retaining image clarity. */
+.executive-members-grid .executive-card:has(.executive-info h3):has(.executive-info h3) .executive-photo img{object-fit:cover;object-position:50% 32%;transform:scale(1.12);image-rendering:auto;}
+.executive-members-grid .executive-card:has(.executive-info h3) .executive-info h3{}
+.executive-members-grid .executive-card:has(.executive-info h3) .executive-photo img{transition:transform .5s ease,object-position .5s ease;}
+@media(prefers-reduced-motion:reduce){.executive-members-grid .executive-card:has(.executive-info h3) .executive-photo img{transition:none;}}
 </style></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
